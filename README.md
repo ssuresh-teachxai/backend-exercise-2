@@ -206,7 +206,6 @@ After successful startup, the API will be available at:
 API: http://localhost:8000
 Swagger Docs: http://localhost:8000/docs
 
-
 ![alt text](image.png)
 
 ## API Testing
