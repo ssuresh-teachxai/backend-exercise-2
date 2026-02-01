@@ -182,3 +182,32 @@ When deleting a folder, you should handle one of the following strategies:
 ### Root Level Items
 - Files and folders with `parent_folder_id = NULL` are at the root level
 - Each user has their own root level (isolated file systems per user)
+
+
+
+
+## Note:
+
+
+## Run the application
+
+```bash
+python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000
+```
+
+or
+
+```bash
+docker-compose up --build
+```
+
+After successful startup, the API will be available at:
+
+API: http://localhost:8000
+Swagger Docs: http://localhost:8000/docs
+
+
+![alt text](image.png)
+
+## API Testing
+Follow the API Testing Guide in the API_TESTING.md file for instructions on how to test the API.    
